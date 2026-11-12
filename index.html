@@ -2503,3 +2503,28 @@
 
 </body>
 </html>
+} else if (
+                        destination.includes("instagram.com")
+                    ) {
+
+                        platform = "Instagram";
+
+                    }
+
+                    gtag("event", "film_click", {
+
+                        film_name: filmTitle,
+
+                        destination_url: destination,
+
+                        destination_platform: platform
+
+                    });
+
+                });
+
+            });
+
+    </script>
+
+    <!-- Fresh GitHub Pages deployment -->
